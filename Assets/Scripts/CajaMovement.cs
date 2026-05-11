@@ -5,15 +5,11 @@ using UnityEngine;
 public class CajaMovement : MonoBehaviour
 {
     public float speed=-1;
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+public float aceleracion = 1.01f; 
 
-    // Update is called once per frame
     void Update()
     {
-         transform.Translate(0,speed* Time.deltaTime,0);
+        transform.Translate(0, speed * Time.deltaTime, 0);
+        speed *= aceleracion; 
     }
 }
